@@ -1,0 +1,38 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Sistema Académico{% endblock %}</title>
+    
+    <!-- AdminLTE CSS -->
+    <link rel="stylesheet" href="{% static 'adminlte/plugins/fontawesome-free/css/all.min.css' %}">
+    <link rel="stylesheet" href="{% static 'adminlte/plugins/icheck-bootstrap/icheck-bootstrap.min.css' %}">
+    <link rel="stylesheet" href="{% static 'adminlte/dist/css/adminlte.min.css' %}">
+</head>
+<body class="hold-transition sidebar-mini layout-fixed">
+<div class="wrapper">
+
+    <!-- Navbar -->
+    {% include 'dashboard/partials/navbar.html' %}
+    
+    <!-- Sidebar -->
+    {% include 'dashboard/partials/sidebar.html' %}
+    
+    <!-- Content -->
+    <div class="content-wrapper">
+        {% block content %}{% endblock %}
+    </div>
+    
+    <!-- Footer -->
+    {% include 'dashboard/partials/footer.html' %}
+</div>
+
+<!-- Scripts AdminLTE -->
+<script src="{% static 'adminlte/plugins/jquery/jquery.min.js' %}"></script>
+<script src="{% static 'adminlte/plugins/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+<script src="{% static 'adminlte/dist/js/adminlte.min.js' %}"></script>
+{% block extra_js %}{% endblock %}
+</body>
+</html>

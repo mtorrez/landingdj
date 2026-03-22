@@ -1,0 +1,18 @@
+{% extends 'base_admin.html' %}
+{% block title %}Dashboard{% endblock %}
+{% block content %}
+<div class="content-header">
+    <div class="container-fluid">
+        <h1>Bienvenido al Dashboard</h1>
+    </div>
+</div>
+<div class="content">
+    <!-- Opción 1: Botón simple (más común en AdminLTE) -->
+    <form method="post" action="{% url 'logout' %}" style="display: inline;">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-link nav-link p-0 border-0 bg-transparent">
+            <i class="fas fa-sign-out-alt"></i> Cerrar sesión
+        </button>
+    </form>
+</div>
+{% endblock %}
